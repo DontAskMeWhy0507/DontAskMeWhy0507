@@ -17,7 +17,7 @@
 
 - 🛡️ Researching **CAN bus intrusion detection** and **network security** powered by ML/AI ([`CAN`](https://github.com/DontAskMeWhy0507/CAN))
 - 🤖 Exploring **AI/ML, NLP, and Graph systems** — from small language models to knowledge graphs & GraphRAG ([`vietnam-cinema-graph-nlp`](https://github.com/DontAskMeWhy0507/vietnam-cinema-graph-nlp))
-- 📊 Interested in **data analysis**, experimental design, and turning raw telemetry into actionable insights ([`INT3228E`](https://github.com/DontAskMeWhy0507/INT3228E))
+- 📊 Interested in **data analysis**, BI dashboards (**Power BI**), and turning raw telemetry into actionable insights ([`INT3228E`](https://github.com/DontAskMeWhy0507/INT3228E))
 - 🧩 Building **browser extensions** and **everyday utilities** that solve practical problems ([`Vidown`](https://github.com/DontAskMeWhy0507/Vidown), [`Launcher`](https://github.com/DontAskMeWhy0507/Launcher))
 - 🎓 Information Systems student at **VNU-UET**, Hanoi
 
@@ -43,6 +43,7 @@
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMiIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjEwIiByeD0iMSIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjEwIiB5PSI3IiB3aWR0aD0iNCIgaGVpZ2h0PSIxNSIgcng9IjEiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSIxOCIgeT0iMiIgd2lkdGg9IjQiIGhlaWdodD0iMjAiIHJ4PSIxIiBmaWxsPSIjMDAwIi8+PC9zdmc+&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
