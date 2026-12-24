@@ -6,6 +6,8 @@
 📍 Hanoi, Vietnam · Building ML/AI-powered network security, data analysis, and everyday utilities
 
 [![GitHub](https://img.shields.io/badge/GitHub-DontAskMeWhy0507-181717?style=flat-square&logo=github)](https://github.com/DontAskMeWhy0507)
+[![Blog](https://img.shields.io/badge/Blog-dontaskmewhy0507.github.io-1B365D?style=flat-square&logo=googlechrome&logoColor=white)](https://dontaskmewhy0507.github.io)
+[![CV](https://img.shields.io/badge/CV-View%20PDF-2B6CB0?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://dontaskmewhy0507.github.io/cv.pdf)
 [![Repos](https://img.shields.io/badge/Public%20Repos-28-2563EB?style=flat-square&logo=git&logoColor=white)](https://github.com/DontAskMeWhy0507?tab=repositories)
 [![Location](https://img.shields.io/badge/Location-Hanoi%2C%20Vietnam-DC2626?style=flat-square)](https://github.com/DontAskMeWhy0507)
 
